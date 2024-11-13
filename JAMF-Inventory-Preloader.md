@@ -37,7 +37,6 @@ Click `Save`.
 
 ![image](https://github.com/user-attachments/assets/9cd497c0-fac9-4cf6-9cf6-c0de14708562)  
   
-Take note of the `Client ID`, you will need it in a future step.  
 Click `Generate client secret`.  
 
 ![image](https://github.com/user-attachments/assets/c3d65e52-9677-4590-b307-082e3e601bc5)
@@ -46,13 +45,31 @@ Click `Create Secret`
 
 ![image](https://github.com/user-attachments/assets/73d92d39-bed7-42db-8959-3747a238cb5e)
 
+Take note of the `Client ID` and `Client Secret`. You will need these values in Apply your API settings in the App or Apply your API settings via Managed App Config.
+
+![image](https://github.com/user-attachments/assets/32c425b5-40b1-49b1-b119-b84e09fe356a)
+
 
 ## Apply your API settings in the App
 
-In the JAMF Inventory Preloader app open Settings (or press ⌘+,).  
+In the JAMF Inventory Preloader app open Settings (or press ⌘+,). 
+ 
 ![image](https://github.com/user-attachments/assets/3f84211e-983a-4909-93db-8cef390148db)
 
-Navigate to the **API** tab of **Settings**. 
+Navigate to the `API` tab of `Settings`.  
+
+**Tenant Field:** Enter your `JAMF tenant URL`, including `https://` at the beginning, but without a trailing `/` at the end.  
+**Client Id Field:** Enter the `Client ID` value from your previously created API Client.  
+**Secret Field:** Enter the `Secret` value from your previously created API Client.  
+
+![image](https://github.com/user-attachments/assets/5a4c6d29-83f2-4480-91d7-dbf602a75734)
+
+Click `Write to Secure Enclave`.
+Look for green check marks to verify that the values were stored securely.  
+
+![image](https://github.com/user-attachments/assets/4ff2dc43-5f9f-47de-a49b-bf63db40bc1d)
+
+Your App is configured and ready for use!
 
 ## Apply your API settings via Managed App Config
 
