@@ -71,33 +71,38 @@ Your App is configured and ready for use!
 
 ## Apply your API settings via Managed App Config
 
+JAMF Inventory Preload supports Managed App Config! 
+
+You can write your API information to UserDefaults via a policy that runs something similar to:You can write your API information to UserDefaults via a policy that runs something similar to:
+`su -l "$3" -c "defaults write com.dobsonlabs.JAMFInventoryPreloader com.apple.configuration.managed -dict clientid '123456789-client-id-example' tenant 'https://example.jamfcloud.com' secret 'ThisIsAnExampleSecretKey123!'"`
+
 ## Using JAMF Inventory Preloader
 
 ## Limitations
 
 ## Enable Debug Logging
 
-JAMF Inventory Preloader has some verbose logging capabilities that can help in diagnosing issues.
+JAMF Inventory Preloader includes verbose logging capabilities to assist with diagnosing issues.
 
-To enable verbose logging, Open Settings (⌘ ,):  
+To enable verbose logging, navigate to Settings (`⌘ ,`):  
 
 ![image](https://github.com/user-attachments/assets/6bb14edf-31a3-4978-8f85-1a11fe7f8b90)
 
-Toggle 'Enable Debug Logging' to on:  
+Switch `Enable Debug Logging` to `On`:  
 
 ![image](https://github.com/user-attachments/assets/a35177c7-7330-496f-a04a-4723bb72d8de)
 
 ## Viewing debug logs
 
-Once debug logging is enabled in settings you can stream the logs via terminal:
+After enabling debug logging in Settings, you can view the logs in the terminal by running:
 `log stream --predicate 'subsystem == "com.dobsonlabs.JAMFInventoryPreloader" AND category == "IPdebug"' --debug`  
 
 ![image](https://github.com/user-attachments/assets/437504af-102e-47f0-90bb-6edee0d06927)
 
-To view logs in console, begin by enabling the `Include Info Messages` and `Include Debug Messages` in the `Action` menu:
+To view logs in the Console app, first enable `Include Info Messages` and `Include Debug Messages` from the Action menu:
 
 ![image](https://github.com/user-attachments/assets/c49c54a8-17cc-489e-8d40-0a7f533c92c0)
 
-Start streaming and filter by `category:IPdebug` or `subsystem:com.dobsonlabs.JAMFInventoryPreloader`
+Begin streaming logs and filter by `category:IPdebug` or `subsystem:com.dobsonlabs.JAMFInventoryPreloader`
 
 ![image](https://github.com/user-attachments/assets/c859d075-2073-4729-ad79-3e98d5f15d97)
