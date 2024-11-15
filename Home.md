@@ -1,6 +1,4 @@
-# Welcome to the JAMF Inventory Preload wiki!
-
-## Whats is the JAMF Inventory Preloader?
+# Whats is the JAMF Inventory Preloader?
 
 The JAMF Inventory Preloader is a powerful tool for JAMF administrators that simplifies the management of preload records in JAMF Pro. It allows admins to easily create, update, and review individual preload records or batch-process multiple records at once. Designed to streamline workflows, this tool enhances the accuracy and efficiency of inventory management for devices in JAMF, making onboarding and asset management smoother than ever.
 
