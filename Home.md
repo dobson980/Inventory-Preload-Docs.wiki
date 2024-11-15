@@ -83,7 +83,87 @@ _**NOTE**_: JAMF Inventory Preloader will clear UserDefaults once the API creden
 
 ## Using JAMF Inventory Preloader
 
-## Limitations
+### Search for a Device
+
+In the Preload tab, enter a serial number into the search bar and press Enter to start the search.
+
+![image](https://github.com/user-attachments/assets/ffe1b13d-591d-4d4b-9227-d6cd7ac18de4)
+
+### Create a new record
+
+If the record you searched does not exist, you will be prompted to create it.
+
+![image](https://github.com/user-attachments/assets/0044fae6-8393-4173-9b12-7cc7568b46f9)
+
+Complete the record fields as desired and click the ‘Create a New Record’ button to proceed.
+
+![image](https://github.com/user-attachments/assets/431a3e1e-3b2d-4e9a-af9f-a108e67838db)
+
+You will receive confirmation once the record has been successfully written to your JAMF tenant.
+
+![image](https://github.com/user-attachments/assets/a75ab4f1-1c8d-4699-aace-96cc4bb73222)
+
+### Delete a record
+
+Search for the record and click the delete button.
+
+![image](https://github.com/user-attachments/assets/fcb0e117-7b37-492c-aa54-9bf6fd1efc17)
+
+Confirm whether you want to proceed with deleting the record.
+
+![image](https://github.com/user-attachments/assets/cdaa5ff5-3bcb-48c1-828a-68c7704c4088)
+
+You will receive confirmation if the record is successfully deleted.
+
+![image](https://github.com/user-attachments/assets/6d33a4e9-928b-4a7b-a09b-cbedde1ccd69)
+
+### Editing A Record
+
+Search for an existing record, make the necessary edits, and click the ‘Save Current Record’ button.
+
+![image](https://github.com/user-attachments/assets/32fa2770-dfb6-4906-9d6a-2210585c1e3a)
+
+A confirmation message will indicate if the edit was successful.
+
+![image](https://github.com/user-attachments/assets/b72346cb-555d-4961-b392-e4abf8135aec)
+
+### Field Visibility
+
+Use the ‘Toggle Field Visibility’ button to show or hide specific fields in the Preload record form.
+
+![image](https://github.com/user-attachments/assets/f3a2cea8-53d7-46f5-834c-eb03da53dd29)
+
+**Important:** If a field is hidden but contains data when saving or creating a record, the data in the hidden field will not be written to JAMF. A warning will appear to alert you of potential data loss.
+
+![image](https://github.com/user-attachments/assets/305e16df-1231-41ac-a270-5f1385f3a47d)
+
+### Using Inventory View
+
+When the app launches, all preload inventory records are retrieved and displayed in the Inventory table.
+
+![image](https://github.com/user-attachments/assets/e86754dd-5225-4a43-9a16-d54c5e00a71a)
+
+The total count of all inventory preload records is displayed in the bottom bar.
+
+![image](https://github.com/user-attachments/assets/8346d87a-3640-461f-814e-8d36a678df8d)
+
+To manage the potentially large number of preload records, data is not automatically refreshed after editing, creating, or deleting individual records. The “Last Refreshed” section in the bottom bar indicates the most recent update to the table.
+
+![image](https://github.com/user-attachments/assets/137093c4-617a-4dbf-8590-4aed44225917)
+
+### Refreshing the Inventory Table
+
+You can refresh the Inventory Table using the ‘Refresh Data’ button. The process may take a few minutes, depending on the number of preload records in your tenant.
+
+![image](https://github.com/user-attachments/assets/41009ae1-bbc6-4911-95ba-4ad21738380b)
+
+The search bar allows you to filter devices based on the fields available in the Inventory Table.
+
+![image](https://github.com/user-attachments/assets/3f5b9b92-7a62-4891-9a42-fd83b512bca0)
+
+The right-click context menu for any row allows you to initiate Delete or Edit workflows for the selected inventory record.
+
+![image](https://github.com/user-attachments/assets/87dec61c-3a5d-448d-894c-12c4760100eb)
 
 ## Enable Debug Logging
 
@@ -114,9 +194,9 @@ Begin streaming logs and filter by `category:IPdebug` or `subsystem:com.dobsonla
 
 ## Troubleshooting
 
-If your keychain becomes corrupted you can manually clear it via the command line. 
+If the keychain becomes corrupted, you can manually reset it via the command line.
 
-Start by closing JAMF Inventory Preloader. Run the application with --clear-keychain command:
+First, close the JAMF Inventory Preloader application. Then, run the application with the --clear-keychain command:
 
 `open -a "/Applications/JAMF Inventory Preloader.app" --args --clear-keychain`
 
