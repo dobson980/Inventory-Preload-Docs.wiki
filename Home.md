@@ -77,4 +77,29 @@ Your App is configured and ready for use!
 
 ## Limitations
 
-## Logs and Troubleshooting
+## Enable Debug Logging
+
+JAMF Inventory Preloader has some verbose logging capabilities that can help in diagnosing issues.
+
+To enable verbose logging, Open Settings (⌘ ,):  
+
+![image](https://github.com/user-attachments/assets/6bb14edf-31a3-4978-8f85-1a11fe7f8b90)
+
+Toggle 'Enable Debug Logging' to on:  
+
+![image](https://github.com/user-attachments/assets/a35177c7-7330-496f-a04a-4723bb72d8de)
+
+## Viewing debug logs
+
+Once debug logging is enabled in settings you can stream the logs via terminal:
+`log stream --predicate 'subsystem == "com.dobsonlabs.JAMFInventoryPreloader" AND category == "IPdebug"' --debug`  
+
+![image](https://github.com/user-attachments/assets/437504af-102e-47f0-90bb-6edee0d06927)
+
+To view logs in console, begin by enabling the `Include Info Messages` and `Include Debug Messages` in the `Action` menu:
+
+![image](https://github.com/user-attachments/assets/c49c54a8-17cc-489e-8d40-0a7f533c92c0)
+
+Start streaming and filter by `category:IPdebug` or `subsystem:com.dobsonlabs.JAMFInventoryPreloader`
+
+![image](https://github.com/user-attachments/assets/c859d075-2073-4729-ad79-3e98d5f15d97)
