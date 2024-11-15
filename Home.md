@@ -73,8 +73,13 @@ Your App is configured and ready for use!
 
 JAMF Inventory Preload supports Managed App Config! 
 
-You can write your API information to UserDefaults via a policy that runs something similar to:You can write your API information to UserDefaults via a policy that runs something similar to:
-`su -l "$3" -c "defaults write com.dobsonlabs.JAMFInventoryPreloader com.apple.configuration.managed -dict clientid '123456789-client-id-example' tenant 'https://example.jamfcloud.com' secret 'ThisIsAnExampleSecretKey123!'"`
+You can write your API information to UserDefaults via a policy that runs something similar to:You can write your API information to UserDefaults via a policy that runs something similar to:  
+
+`su -l "$3" -c "defaults write com.dobsonlabs.JAMFInventoryPreloader com.apple.configuration.managed -dict clientid '123456789-client-id-example' tenant 'https://example.jamfcloud.com' secret 'ThisIsAnExampleSecretKey123!'"`  
+
+![image](https://github.com/user-attachments/assets/7039be8e-762a-43be-bc4f-96930ce9a70c)
+
+_**NOTE**_: JAMF Inventory Preloader will clear UserDefaults once the API credentials are ingested and safely stored in Secure Enclave.  
 
 ## Using JAMF Inventory Preloader
 
@@ -105,4 +110,14 @@ To view logs in the Console app, first enable `Include Info Messages` and `Inclu
 
 Begin streaming logs and filter by `category:IPdebug` or `subsystem:com.dobsonlabs.JAMFInventoryPreloader`
 
-![image](https://github.com/user-attachments/assets/c859d075-2073-4729-ad79-3e98d5f15d97)
+![image](https://github.com/user-attachments/assets/c859d075-2073-4729-ad79-3e98d5f15d97)  
+
+## Troubleshooting
+
+If your keychain becomes corrupted you can manually clear it via the command line. 
+
+Start by closing JAMF Inventory Preloader. Run the application with --clear-keychain command:
+
+`open -a "/Applications/JAMF Inventory Preloader.app" --args --clear-keychain`
+
+The application will open briefly and then close. Restart the application, and the keychain will be reset, ready for a fresh setup.
