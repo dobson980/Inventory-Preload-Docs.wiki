@@ -1,6 +1,6 @@
-# Whats is the JAMF Inventory Preloader?
+# Whats is the Inventory Preloader?
 
-The JAMF Inventory Preloader is a powerful tool for JAMF administrators that simplifies the management of preload records in JAMF Pro. It allows admins to easily create, update, and review individual preload records or batch-process multiple records at once. Designed to streamline workflows, this tool enhances the accuracy and efficiency of inventory management for devices in JAMF, making onboarding and asset management smoother than ever.
+The Inventory Preloader is a powerful tool for JAMF administrators that simplifies the management of preload records in JAMF Pro. It allows admins to easily create, update, and review individual preload records or batch-process multiple records at once. Designed to streamline workflows, this tool enhances the accuracy and efficiency of inventory management for devices in JAMF, making onboarding and asset management smoother than ever.
 
 ## Prerequisites
 * **Access to JAMF Pro:** You need an active JAMF Pro tenant with API access enabled.
@@ -43,14 +43,14 @@ Click `Create Secret`
 
 ![image](https://github.com/user-attachments/assets/73d92d39-bed7-42db-8959-3747a238cb5e)
 
-Take note of the `Client ID` and `Client Secret`. You will need these values in [Apply your API settings in the App](https://github.com/dobson980/JAMF-Inventory-Preload-Docs/wiki/JAMF-Inventory-Preloader#apply-your-api-settings-in-the-app) or [Apply your API settings via Managed App Config](https://github.com/dobson980/JAMF-Inventory-Preload-Docs/wiki/JAMF-Inventory-Preloader#apply-your-api-settings-via-managed-app-config).
+Take note of the `Client ID` and `Client Secret`. You will need these values in [Apply your API settings in the App](https://github.com/dobson980/Inventory-Preload-Docs/wiki/Inventory-Preloader#apply-your-api-settings-in-the-app) or [Apply your API settings via Managed App Config](https://github.com/dobson980/Inventory-Preload-Docs/wiki/Inventory-Preloader#apply-your-api-settings-via-managed-app-config).
 
 ![image](https://github.com/user-attachments/assets/32c425b5-40b1-49b1-b119-b84e09fe356a)
 
 
 ## Apply your API settings in the App
 
-In the JAMF Inventory Preloader app open Settings (or press ⌘+,). 
+In the Inventory Preloader app open Settings (or press ⌘+,). 
  
 ![image](https://github.com/user-attachments/assets/3f84211e-983a-4909-93db-8cef390148db)
 
@@ -71,17 +71,17 @@ Your App is configured and ready for use!
 
 ## Apply your API settings via Managed App Config
 
-JAMF Inventory Preload supports Managed App Config! 
+Inventory Preload supports Managed App Config! 
 
 You can write your API information to UserDefaults via a policy that runs something similar to:You can write your API information to UserDefaults via a policy that runs something similar to:  
 
-`su -l "$3" -c "defaults write com.dobsonlabs.JAMFInventoryPreloader com.apple.configuration.managed -dict clientid '123456789-client-id-example' tenant 'https://example.jamfcloud.com' secret 'ThisIsAnExampleSecretKey123!'"`  
+`su -l "$3" -c "defaults write com.dobsonlabs.InventoryPreloader com.apple.configuration.managed -dict clientid '123456789-client-id-example' tenant 'https://example.jamfcloud.com' secret 'ThisIsAnExampleSecretKey123!'"`  
 
 ![image](https://github.com/user-attachments/assets/7039be8e-762a-43be-bc4f-96930ce9a70c)
 
-_**NOTE**_: JAMF Inventory Preloader will clear UserDefaults once the API credentials are ingested and safely stored in Secure Enclave.  
+_**NOTE**_: Inventory Preloader will clear UserDefaults once the API credentials are ingested and safely stored in Secure Enclave.  
 
-## Using JAMF Inventory Preloader
+## Using Inventory Preloader
 
 ### Search for a Device
 
@@ -180,7 +180,7 @@ Switch `Enable Debug Logging` to `On`:
 ## Viewing debug logs
 
 After enabling debug logging in Settings, you can view the logs in the terminal by running:
-`log stream --predicate 'subsystem == "com.dobsonlabs.JAMFInventoryPreloader" AND category == "IPdebug"' --debug`  
+`log stream --predicate 'subsystem == "com.dobsonlabs.InventoryPreloader" AND category == "IPdebug"' --debug`  
 
 ![image](https://github.com/user-attachments/assets/437504af-102e-47f0-90bb-6edee0d06927)
 
@@ -188,7 +188,7 @@ To view logs in the Console app, first enable `Include Info Messages` and `Inclu
 
 ![image](https://github.com/user-attachments/assets/c49c54a8-17cc-489e-8d40-0a7f533c92c0)
 
-Begin streaming logs and filter by `category:IPdebug` or `subsystem:com.dobsonlabs.JAMFInventoryPreloader`
+Begin streaming logs and filter by `category:IPdebug` or `subsystem:com.dobsonlabs.InventoryPreloader`
 
 ![image](https://github.com/user-attachments/assets/c859d075-2073-4729-ad79-3e98d5f15d97)  
 
@@ -196,8 +196,8 @@ Begin streaming logs and filter by `category:IPdebug` or `subsystem:com.dobsonla
 
 If the keychain becomes corrupted, you can manually reset it via the command line.
 
-First, close the JAMF Inventory Preloader application. Then, run the application with the --clear-keychain command:
+First, close the Inventory Preloader application. Then, run the application with the --clear-keychain command:
 
-`open -a "/Applications/JAMF Inventory Preloader.app" --args --clear-keychain`
+`open -a "/Applications/Inventory Preloader.app" --args --clear-keychain`
 
 The application will open briefly and then close. Restart the application, and the keychain will be reset, ready for a fresh setup.
