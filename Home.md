@@ -43,7 +43,7 @@ Click `Create Secret`
 
 ![image](https://github.com/user-attachments/assets/73d92d39-bed7-42db-8959-3747a238cb5e)
 
-Take note of the `Client ID` and `Client Secret`. You will need these values in [Apply your API settings in the App](https://github.com/dobson980/Inventory-Preload-Docs/wiki/Inventory-Preloader#apply-your-api-settings-in-the-app) or [Apply your API settings via Managed App Config](https://github.com/dobson980/Inventory-Preload-Docs/wiki/Inventory-Preloader#apply-your-api-settings-via-managed-app-config).
+Take note of the `Client ID` and `Client Secret`. You will need these values in [Apply your API settings in the App](https://github.com/dobson980/Inventory-Preload-Docs/wiki#apply-your-api-settings-in-the-app) or [Apply your API settings via Managed App Config](https://github.com/dobson980/Inventory-Preload-Docs/wiki#apply-your-api-settings-via-managed-app-config).
 
 ![image](https://github.com/user-attachments/assets/32c425b5-40b1-49b1-b119-b84e09fe356a)
 
