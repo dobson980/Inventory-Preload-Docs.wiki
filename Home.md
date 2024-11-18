@@ -4,7 +4,7 @@ The Inventory Preloader is a powerful tool for JAMF administrators that simplifi
 
 ## Prerequisites
 * **Access to JAMF Pro:** You need an active JAMF Pro tenant with API access enabled.
-* **API Client Setup:** The application requires an API client configured in JAMF Pro with appropriate permissions (see “Setting up API Role and Client” below).
+* **API Client Setup:** The application requires an API client configured in JAMF Pro with appropriate permissions (see “[Setting up API Role and Client](https://github.com/dobson980/Inventory-Preload-Docs/wiki#setting-up-api-role-and-client-in-jamf)” below).
 * **MacOS Version:** JAMF Inventory Preloader is compatible and tested with macOS 15.0 or later.
 
 ## Setting up API Role and Client in JAMF
