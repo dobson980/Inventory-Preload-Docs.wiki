@@ -49,7 +49,7 @@ Take note of the `Client ID` and `Client Secret`. You will need these values in 
 
 ## Launching Inventory Preloader for the first time
 
-When you launch the application for the first time, you'll be prompted to grant access to three keychain values. The Inventory Preloader relies on these keychain values to access API credentials stored in the secure enclave. Make sure to select `Always Allow` for each prompt to ensure seamless functionality.
+When you launch the application for the first time, you'll be prompted to grant access to three keychain values. The Inventory Preloader relies on these keychain values to access API credentials stored in the secure enclave. Make sure to select `Always Allow` for each prompt to ensure seamless functionality.  
 ![image](https://github.com/user-attachments/assets/23c5849b-b3e7-4283-8f67-38aea19a6b4e)
 ![image](https://github.com/user-attachments/assets/0a8d2777-c253-430c-8d4b-a7bc8feedb94)
 ![image](https://github.com/user-attachments/assets/44a8116b-9780-4134-881f-1a6d5a43d9f1)
