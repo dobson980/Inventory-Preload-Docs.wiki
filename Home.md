@@ -17,7 +17,7 @@ Give the role the following permissions:
 `Read Inventory Preload Records`  
 `Read Mobile Device Extension Attributes`   
 `Read Computer Extension Attributes`  
-`Read Departments`
+`Read Departments`  
 `Read Buildings`  
 `Create Inventory Preload Records`  
 `Update Inventory Preload Records`  
