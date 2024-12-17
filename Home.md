@@ -17,14 +17,15 @@ Give the role the following permissions:
 `Read Inventory Preload Records`  
 `Read Mobile Device Extension Attributes`   
 `Read Computer Extension Attributes`  
-`Read Departments`  
+`Read Departments`
+`Read Buildings`  
 `Create Inventory Preload Records`  
 `Update Inventory Preload Records`  
 `Delete Inventory Preload Records`  
 
 Click `Save`.  
   
-![image](https://github.com/user-attachments/assets/3ad133de-b898-4df3-a473-6cb87a109d9f)
+<img width="1191" alt="image" src="https://github.com/user-attachments/assets/856f5224-a710-4870-8d49-b9fd8fb20fb6" />
   
 Click `+ New` under `API Clients` to add a new client.  
 Enter a `DisplayName` for your new client.  
