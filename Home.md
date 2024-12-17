@@ -27,6 +27,7 @@ Click `Save`.
   
 <img width="1191" alt="image" src="https://github.com/user-attachments/assets/856f5224-a710-4870-8d49-b9fd8fb20fb6" />  
   
+
 Click `+ New` under `API Clients` to add a new client.  
 Enter a `DisplayName` for your new client.  
 Select the `role` you created in the previous step.  
