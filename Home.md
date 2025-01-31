@@ -82,13 +82,11 @@ Your App is configured and ready for use!
 
 Inventory Preloader is designed to utilize managed app configure, which translates to user defaults on macOS. You can use a JAMF script to write your API credentials to user defaults for distributing Inventory Preloader. We acknowledge that this is not the ideal method for storing credentials; therefore, the Inventory Preloader application will clear UserDefaults once the API credentials have been ingested and securely stored in the Secure Enclave.
 
-You can write your API information to UserDefaults via a policy that runs something similar to:You can write your API information to UserDefaults via a policy that runs something similar to:  
+You can write your API information to UserDefaults via a policy that runs something similar to:  
 
 `su -l "$3" -c "defaults write com.dobsonlabs.InventoryPreloader com.apple.configuration.managed -dict clientid '123456789-client-id-example' tenant 'https://example.jamfcloud.com' secret 'ThisIsAnExampleSecretKey123!'"`  
 
 ![image](https://github.com/user-attachments/assets/7039be8e-762a-43be-bc4f-96930ce9a70c)
-
-_**NOTE**_: Inventory Preloader will clear UserDefaults once the API credentials are ingested and safely stored in Secure Enclave.  
 
 ## Using Inventory Preloader
 
