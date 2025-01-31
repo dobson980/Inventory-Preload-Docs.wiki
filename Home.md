@@ -80,7 +80,7 @@ Your App is configured and ready for use!
 
 ## Apply your API settings via Managed App Config
 
-Inventory Preload supports Managed App Config! 
+Inventory Preloader is designed to utilize managed app configure, which translates to user defaults on macOS. You can use a JAMF script to write your API credentials to user defaults for distributing Inventory Preloader. We acknowledge that this is not the ideal method for storing credentials; therefore, the Inventory Preloader application will clear UserDefaults once the API credentials have been ingested and securely stored in the Secure Enclave.
 
 You can write your API information to UserDefaults via a policy that runs something similar to:You can write your API information to UserDefaults via a policy that runs something similar to:  
 
