@@ -116,5 +116,58 @@ Check or uncheck fields to show or hide specific fields in the Preload record fo
 
 ### Using the Inventory List
 
-### Refreshing the Inventory List
+In the Inventory Preloader app open the Inventory List.
+
+<p>
+<img width="325" alt="Inventory List Button" src="https://github.com/user-attachments/assets/ae255c8d-3126-46f4-956c-3a1a96ffbc03" />
+<p>
+
+
+### Refreshing Inventory Preload Records
+
+If your API credentials are configured, the Inventory List automatically starts a background refresh when the app launches.
+
+As you update records and push changes to Jamf, the app also updates your local cache so your edits are reflected immediately. If you are working in a shared environment where other administrators may be updating preload records, you should periodically refresh to ensure you are viewing the latest data.
+
+#### Manual refresh
+
+To pull the most current Inventory Preload records from Jamf, tap the **Refresh** button in the Inventory List.
+
+<p>
+<img width="350" alt="Refresh Button" src="https://github.com/user-attachments/assets/949dfd10-b23e-4a18-9247-f7f06db76635" />
+<p>
+
+#### Refresh status
+
+A progress bar appears during the refresh to indicate status and completion.
+
+<img width="350" alt="Refresh Progress" src="https://github.com/user-attachments/assets/cc6905c3-5639-4a6d-84ca-f53d82fa3acc" />
+
+### Inventory List Search
+
+Use the search bar to locate records using **any preload field**. While the Inventory List displays only **Serial Number**, **Device Type**, and **Asset Tag**, the search engine evaluates all available preload fields for each record. This makes it an efficient way to find specific devices or validate preload data without opening individual records.
+
+<p>
+<img width="350" alt="Inventory List Search" src="https://github.com/user-attachments/assets/927c0f94-fda5-4c70-8fec-dc8df7d7bcd9" />
+<p>
+
+### Inventory Record Details
+
+Select a record from the Inventory List to open a preview window. This view provides a quick, read-only snapshot of the record’s preload data so you can confirm key details at a glance.
+
+<p>
+<img width="350" alt="Preview Window" src="https://github.com/user-attachments/assets/3e0fb897-28f5-4c2a-b423-62505c5ac6b5" />
+<p>
+
+From the preview window, tap **Edit** to jump directly into edit mode and make updates immediately.
+
+<p>
+<img width="350" alt="Edit Button" src="https://github.com/user-attachments/assets/192940b3-8466-4a2c-84bf-d55a667ef060" />
+<p>
+
+Use the **Back ( < )** button to discard changes and return to the detail view, or tap **Save Record** to apply your updates and return to the record details.
+
+<p>
+<img width="350" alt="Back to Detail Window" src="https://github.com/user-attachments/assets/a4d1058e-2d91-486a-af5f-c15b555684eb" />
+<p>
 
