@@ -48,3 +48,13 @@ Click `Create Secret`
 Take note of the `Client ID` and `Client Secret`. You will need these values in [Apply your API settings in the App](https://github.com/dobson980/Inventory-Preload-Docs/wiki#apply-your-api-settings-in-the-app) or [Apply your API settings via Managed App Config](https://github.com/dobson980/Inventory-Preload-Docs/wiki#apply-your-api-settings-via-managed-app-config).
 
 ![image](https://github.com/user-attachments/assets/32c425b5-40b1-49b1-b119-b84e09fe356a)
+
+## Platform-specific guides
+
+Inventory Preloader is available on **macOS** and **iOS**. While core functionality is consistent, setup and workflows can differ by platform. Use the appropriate guide below for configuration, UI walkthroughs, and best-practice workflows.
+
+- **[iOS Guide](https://github.com/dobson980/Inventory-Preload-Docs/wiki/iOS)**  
+  Mobile-first workflows for on-site and on-the-go edits.
+
+- **[macOS Guide](https://github.com/dobson980/Inventory-Preload-Docs/wiki/MacOS)**  
+  Full desktop experience for high-volume review and administration.
