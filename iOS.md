@@ -18,3 +18,23 @@ Look for green check marks to verify that the values were stored securely.
 <p>
 <img width="350" alt="Green Checkmarks" src="https://github.com/user-attachments/assets/7fe0ee7a-2ede-4fbe-bb0e-a161834a815d" />
 <p>
+
+## Apply your API settings via Managed App Config
+Inventory Preloader is designed to utilize managed app config. You can use JAMF to write your API credentials when deploying Inventory Preloader.
+
+## Using Inventory Preloader
+
+### Search for a Device
+
+### Create a new record
+
+### Delete a record
+
+### Editing A Record
+
+### Field Visibility
+
+### Using the Inventory List
+
+### Refreshing the Inventory List
+
