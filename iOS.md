@@ -82,7 +82,37 @@ You will receive confirmation if the record is successfully deleted.
 
 ### Editing A Record
 
+Search for an existing record, make the necessary edits, and click the ‘Save Record’ button.
+
+<p>
+<img width="350" alt="Save Record" src="https://github.com/user-attachments/assets/28ab643a-fd06-4b1c-aa41-c32cf8a58e11" />
+<p>
+
+A confirmation message will indicate if the edit was successful.
+
+<p>
+<img width="350" alt="Save Confirmation" src="https://github.com/user-attachments/assets/e1bbe1f7-fbb3-470b-89b3-108543da5300" />
+<p>
+
 ### Field Visibility
+
+Load a record into context. Tap the 'Field Visibility' button.
+
+<p>
+<img width="350" alt="Field Visibility Button" src="https://github.com/user-attachments/assets/d8d122c9-7407-49d2-b45f-61e6b741cb16" />
+<p>
+
+Check or uncheck fields to show or hide specific fields in the Preload record form.
+
+<p>
+<img width="350" alt="Select Fields" src="https://github.com/user-attachments/assets/82f2d3f8-8ece-4af7-8db9-d88d1f775875" />
+<p>
+
+**Important:** If a field is hidden but contains data when saving or creating a record, the data in the hidden field will not be written to JAMF. A warning will appear to alert you of potential data loss.
+
+<p>
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/8d0b77a9-2903-465a-9744-474e98d970cc" />
+<p>
 
 ### Using the Inventory List
 
