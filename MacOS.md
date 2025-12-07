@@ -2,9 +2,9 @@
 
 When you launch the application for the first time, you'll be prompted to grant access to three keychain values. The Inventory Preloader relies on these keychain values to access API credentials stored in the secure enclave. Make sure to select `Always Allow` for each prompt to ensure seamless functionality.  
 
-![image](https://github.com/user-attachments/assets/23c5849b-b3e7-4283-8f67-38aea19a6b4e)
-![image](https://github.com/user-attachments/assets/0a8d2777-c253-430c-8d4b-a7bc8feedb94)
-![image](https://github.com/user-attachments/assets/44a8116b-9780-4134-881f-1a6d5a43d9f1)
+<img width="350" alt="tenant" src="https://github.com/user-attachments/assets/2a85a045-efe9-40c5-83b3-7bb113c4aae5" /><br>
+<img width="350" alt="client" src="https://github.com/user-attachments/assets/b54214b9-4c79-4631-8397-78d85fed3af9" /><br>
+<img width="350" alt="secret" src="https://github.com/user-attachments/assets/120d2db3-ec4f-4ebb-8635-7996a1bec5ec" />
 
 ## Apply your API settings in the App
 
@@ -43,13 +43,13 @@ You can write your API information to UserDefaults via a policy that runs someth
 
 In the Preload tab, enter a serial number into the search bar and press Enter to start the search.
 
-![image](https://github.com/user-attachments/assets/ffe1b13d-591d-4d4b-9227-d6cd7ac18de4)
+<img width= "900" alt="search for record" src="https://github.com/user-attachments/assets/8e82329c-15fe-464e-aa61-7bbe05f602f0" />
 
 ### Create a new record
 
 If the record you searched does not exist, you will be prompted to create it.
 
-![image](https://github.com/user-attachments/assets/0044fae6-8393-4173-9b12-7cc7568b46f9)
+<img alt="create record" src="https://github.com/user-attachments/assets/f4388e6d-1020-4376-b04a-bd62631609a7" />
 
 Complete the record fields as desired and click the ‘Create a New Record’ button to proceed.
 
