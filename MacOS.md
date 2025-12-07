@@ -49,29 +49,29 @@ In the Preload tab, enter a serial number into the search bar and press Enter to
 
 If the record you searched does not exist, you will be prompted to create it.
 
-<img alt="create record" src="https://github.com/user-attachments/assets/f4388e6d-1020-4376-b04a-bd62631609a7" />
+<img width="350" alt="create record" src="https://github.com/user-attachments/assets/f4388e6d-1020-4376-b04a-bd62631609a7" />
 
 Complete the record fields as desired and click the ‘Create a New Record’ button to proceed.
 
-![image](https://github.com/user-attachments/assets/431a3e1e-3b2d-4e9a-af9f-a108e67838db)
+<img width="900" alt="create record" src="https://github.com/user-attachments/assets/f87083d8-47c7-447f-8b5b-2f793ee48c05" />
 
 You will receive confirmation once the record has been successfully written to your JAMF tenant.
 
-![image](https://github.com/user-attachments/assets/a75ab4f1-1c8d-4699-aace-96cc4bb73222)
+<img width="350" alt="create record confirmation" src="https://github.com/user-attachments/assets/116d7e82-b915-42ad-945c-e8fba656cc1c" />
 
 ### Delete a record
 
 Search for the record and click the delete button.
 
-![image](https://github.com/user-attachments/assets/fcb0e117-7b37-492c-aa54-9bf6fd1efc17)
+<img width="1000" alt="delete record" src="https://github.com/user-attachments/assets/1957c2b5-5471-4ccf-a88a-ff2b0c58b141" />
 
 Confirm whether you want to proceed with deleting the record.
 
-![image](https://github.com/user-attachments/assets/cdaa5ff5-3bcb-48c1-828a-68c7704c4088)
+<img width="350" alt="deletion confirmation" src="https://github.com/user-attachments/assets/7648923f-b483-4507-9e4f-c50ffbb8c93c" />
 
 You will receive confirmation if the record is successfully deleted.
 
-![image](https://github.com/user-attachments/assets/6d33a4e9-928b-4a7b-a09b-cbedde1ccd69)
+<img width="350" alt="deletion success" src="https://github.com/user-attachments/assets/22d9e86e-b8f4-4381-9ae1-2b6b1ecffbc3" />
 
 ### Editing A Record
 
