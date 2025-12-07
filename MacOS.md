@@ -77,21 +77,21 @@ You will receive confirmation if the record is successfully deleted.
 
 Search for an existing record, make the necessary edits, and click the ‘Save Current Record’ button.
 
-![image](https://github.com/user-attachments/assets/32fa2770-dfb6-4906-9d6a-2210585c1e3a)
+<img width="900" alt="edit image" src="https://github.com/user-attachments/assets/270ea1a9-0c3d-4305-885f-b49986fa0856" />
 
 A confirmation message will indicate if the edit was successful.
 
-![image](https://github.com/user-attachments/assets/b72346cb-555d-4961-b392-e4abf8135aec)
+<img width="350" alt="edit confirmation" src="https://github.com/user-attachments/assets/28d4b578-8f38-49f1-a461-0e2459348abc" />
 
 ### Field Visibility
 
 Use the ‘Toggle Field Visibility’ button to show or hide specific fields in the Preload record form.
 
-![image](https://github.com/user-attachments/assets/f3a2cea8-53d7-46f5-834c-eb03da53dd29)
+<img width="900" alt="preload field toggles" src="https://github.com/user-attachments/assets/7933f24b-9044-461b-a9ae-026bc74df748" />
 
 **Important:** If a field is hidden but contains data when saving or creating a record, the data in the hidden field will not be written to JAMF. A warning will appear to alert you of potential data loss.
 
-![image](https://github.com/user-attachments/assets/305e16df-1231-41ac-a270-5f1385f3a47d)
+<img width="900" alt="field toggle warning" src="https://github.com/user-attachments/assets/fcfccb2b-89bf-4d19-bb55-73073a441464" />
 
 ### Using Inventory View
 
