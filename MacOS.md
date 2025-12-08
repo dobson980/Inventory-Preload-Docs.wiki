@@ -97,21 +97,21 @@ Use the ‘Toggle Field Visibility’ button to show or hide specific fields in 
 
 When the app launches, all preload inventory records are retrieved and displayed in the Inventory table.
 
-![image](https://github.com/user-attachments/assets/e86754dd-5225-4a43-9a16-d54c5e00a71a)
+<img width="900" alt="Inventory Record List" src="https://github.com/user-attachments/assets/d53b83c3-1853-46f4-9f54-7bbe1c1f0fd6" />
 
 The total count of all inventory preload records is displayed in the bottom bar.
 
-![image](https://github.com/user-attachments/assets/8346d87a-3640-461f-814e-8d36a678df8d)
+<img width="150" alt="record count" src="https://github.com/user-attachments/assets/5567752a-36f3-4989-a0cd-6fbe50200d15" />
 
 To manage the potentially large number of preload records, data is not automatically refreshed after editing, creating, or deleting individual records. The “Last Refreshed” section in the bottom bar indicates the most recent update to the table.
 
-![image](https://github.com/user-attachments/assets/137093c4-617a-4dbf-8590-4aed44225917)
+<img width="150" alt="last refresh" src="https://github.com/user-attachments/assets/82e7d60a-2a5c-4353-96e8-7e2e91e97965" />
 
 ### Refreshing the Inventory Table
 
 You can refresh the Inventory Table using the ‘Refresh Data’ button. The process may take a few minutes, depending on the number of preload records in your tenant.
 
-![image](https://github.com/user-attachments/assets/41009ae1-bbc6-4911-95ba-4ad21738380b)
+<img width="900" alt="record refresh" src="https://github.com/user-attachments/assets/29ed2c74-7f85-41ee-81d0-d56dbc00fb32" />
 
 The search bar allows you to filter devices based on the fields available in the Inventory Table.
 
