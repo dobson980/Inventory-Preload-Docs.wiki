@@ -97,6 +97,8 @@ Use the ‘Toggle Field Visibility’ button to show or hide specific fields in 
 
 When the app launches, all preload inventory records are retrieved and displayed in the Inventory table.
 
+As you update records and push changes to Jamf, the app also updates your local cache so your edits are reflected immediately in the Inventory View. If you are working in a shared environment where other administrators may be updating preload records, you should periodically refresh to ensure you are viewing the latest data.
+
 <img width="900" alt="Inventory Record List" src="https://github.com/user-attachments/assets/d53b83c3-1853-46f4-9f54-7bbe1c1f0fd6" />
 
 The total count of all inventory preload records is displayed in the bottom bar.
