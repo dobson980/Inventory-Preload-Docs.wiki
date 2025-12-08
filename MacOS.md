@@ -115,11 +115,11 @@ You can refresh the Inventory Table using the ‘Refresh Data’ button. The pro
 
 The search bar allows you to filter devices based on the fields available in the Inventory Table.
 
-![image](https://github.com/user-attachments/assets/3f5b9b92-7a62-4891-9a42-fd83b512bca0)
+<img width="900" alt="search records" src="https://github.com/user-attachments/assets/bb5fea12-a48c-406c-8a10-2db62eb723bd" />
 
 The right-click context menu for any row allows you to initiate Delete or Edit workflows for the selected inventory record.
 
-![image](https://github.com/user-attachments/assets/87dec61c-3a5d-448d-894c-12c4760100eb)
+<img width="900" alt="right click context menu" src="https://github.com/user-attachments/assets/db02e55a-2f76-440a-a658-2d588edf210f" />
 
 ## Enable Debug Logging
 
