@@ -107,13 +107,15 @@ To manage the potentially large number of preload records, data is not automatic
 
 <img width="150" alt="last refresh" src="https://github.com/user-attachments/assets/82e7d60a-2a5c-4353-96e8-7e2e91e97965" />
 
-### Refreshing the Inventory Table
+#### Refreshing the Inventory Table
 
 You can refresh the Inventory Table using the ‘Refresh Data’ button. The process may take a few minutes, depending on the number of preload records in your tenant.
 
 <img width="900" alt="record refresh" src="https://github.com/user-attachments/assets/29ed2c74-7f85-41ee-81d0-d56dbc00fb32" />
 
-The search bar allows you to filter devices based on the fields available in the Inventory Table.
+#### Inventory View Search
+
+Use the search bar to locate records using any preload field. The search engine evaluates all available preload fields for each record. This makes it an efficient way to find specific devices or validate preload data without opening individual records.
 
 <img width="900" alt="search records" src="https://github.com/user-attachments/assets/bb5fea12-a48c-406c-8a10-2db62eb723bd" />
 
