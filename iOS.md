@@ -22,7 +22,23 @@ Look for green check marks to verify that the values were stored securely.
 Your App is configured and ready for use!
 
 ## Apply your API settings via Managed App Config
-Inventory Preloader is designed to utilize managed app config. You can use JAMF to write your API credentials when deploying Inventory Preloader.
+
+Inventory Preloader supports Managed App Configuration, allowing Jamf Pro to deliver API credentials directly to the application at deployment time.
+
+Use the following schema to define your API settings in the Managed App Configuration payload:
+
+```
+<dict>
+    <key>tenant</key>
+    <string>https://yourtenant.jamfcloud.com</string>
+
+    <key>clientid</key>
+    <string>EXAMPLE-INV-PRELOADER-CLIENT-ID</string>
+
+    <key>secret</key>
+    <string>ExAmPlE_sEcReT-V@lU3</string>
+</dict>
+```
 
 ## Using Inventory Preloader
 
